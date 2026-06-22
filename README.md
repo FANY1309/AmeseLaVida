@@ -20,7 +20,7 @@ Sitio web de la asociación Ámese la Vida / ICSVial, centrado en su labor de ed
 ## Instalación
 
 ```bash
-git clone https://github.com/TU-USUARIO/AmeseLaVida.git
+git clone https://github.com/FANY1309/AmeseLaVida.git
 cd AmeseLaVida
 npm install
 ```
@@ -51,12 +51,11 @@ npm run preview
 
 Antes del primer despliegue:
 
-1. Sustituye `TU-USUARIO` en `package.json` y en este README por el usuario o la organización de GitHub.
-2. Comprueba que el repositorio se llama `AmeseLaVida`. Si utiliza otro nombre, actualiza `base` en `vite.config.js`.
-3. Configura el remoto:
+1. Comprueba que el repositorio se llama `AmeseLaVida`. Si utiliza otro nombre, actualiza `base` en `vite.config.js`.
+2. Configura el remoto:
 
 ```bash
-git remote add origin https://github.com/TU-USUARIO/AmeseLaVida.git
+git remote add origin https://github.com/FANY1309/AmeseLaVida.git
 git push -u origin main
 ```
 
@@ -76,7 +75,7 @@ En GitHub, abre **Settings → Pages** y configura:
 
 ## URL pública
 
-https://TU-USUARIO.github.io/AmeseLaVida/
+https://fany1309.github.io/AmeseLaVida/
 
 ## Scripts disponibles
 
